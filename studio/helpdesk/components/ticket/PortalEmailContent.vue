@@ -28,11 +28,8 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { __ } from "@helpdesk/shared/translation";
-import {
-  applyCssToIframe,
-  stripEmailColors,
-  useDataTheme,
-} from "@framework/ui/components/ActivityTimeline/utils";
+import { applyCssToIframe } from "@framework/ui/components/ActivityTimeline/emailCss";
+import { stripEmailColors, useDataTheme } from "@framework/ui/components/ActivityTimeline/utils";
 
 const QUOTE_SELECTORS = [
   "div.gmail_quote",
